@@ -86,7 +86,7 @@ After the release of `AWSCore.jl@2.0` the archival and deprecation of other low 
 
 The proposed architecture for a system would look like:
 
-![AWSCore Architecture Diagram](imgs/AWSCore-2.0.png)
+![AWSCore Architecture Diagram](https://github.com/mattBrzezinski/JuliaCloud-AWS-State/raw/master/imgs/AWSCore-2.0.png)
 
 ### `AWSCore.jl`
 Would hold the `structs` for each type of request we will dispatch on. 
@@ -141,7 +141,7 @@ We can also use GitHub actions to trigger alarms and gather metrics.
 ## Use Cases
 
 ### Creating or Updating an API Wrapper
-![Create Update API Workflow](imgs/Create-Update-API-Workflow.png)
+![Create Update API Workflow](https://github.com/mattBrzezinski/JuliaCloud-AWS-State/raw/master/imgs/Create-Update-API-Workflow.png)
 
 ### Low-Level Wrapper Usage
 Low-Level wrapper usage would look similar to the current `AWSCore.jl`.
