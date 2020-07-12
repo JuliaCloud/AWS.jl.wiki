@@ -1,7 +1,7 @@
 # Current state of AWS in JuliaCloud
 
 ## Contact Info
-matt.brzezinski@invenia.ca
+[@mattBrzezinski] on GitHub and the Julia Slack
 
 ## Tenets
 - Make using AWS easy for the average Julia user
